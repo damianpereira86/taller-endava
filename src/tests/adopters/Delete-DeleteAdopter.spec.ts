@@ -3,7 +3,7 @@ import { CreateAdopterModel } from "../../models/requests/CreateAdopterModel.js"
 import { AdopterModel } from "../../models/responses/AdopterModel.js";
 import "chai/register-should.js";
 
-describe.only("Delete Adopter", () => {
+describe("Delete Adopter", () => {
   const adopterService = new AdopterService();
   let adopterId: number;
   let secondAdopterId: number;
